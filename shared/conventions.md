@@ -1,6 +1,6 @@
 # Branch and Commit Convention
 
-This document describes the branch naming and commit message conventions for WSA Installer.
+This document describes the branch naming and commit message conventions for WSA Next.
 
 ## Branch Naming
 

@@ -1,10 +1,10 @@
 # Release Strategy
 
-This document describes the release process for WSA Installer repositories.
+This document describes the release process for WSA Next repositories.
 
 ## Versioning
 
-WSA Installer follows [Semantic Versioning](https://semver.org/):
+WSA Next follows [Semantic Versioning](https://semver.org/):
 
 ```
 MAJOR.MINOR.PATCH

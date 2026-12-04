@@ -1,19 +1,19 @@
 <div align="center">
 
 <a href="https://github.com/WSA-Installer">
-  <img src="https://raw.githubusercontent.com/WSA-Installer/wsa-installer/main/assets/icon.png" alt="WSA Installer" width="120">
+  <img src="https://raw.githubusercontent.com/WSA-Next/wsa-installer/main/assets/icon.png" alt="WSA Next" width="120">
 </a>
 
-# WSA Installer
+# WSA Next
 
 ### The Modern Windows Subsystem for Android Installation & Management Toolkit
 
-![Organization](https://img.shields.io/badge/Organization-WSA--Installer-1B72C0?style=for-the-badge&logo=github)
+![Organization](https://img.shields.io/badge/Organization-WSA--Next-1B72C0?style=for-the-badge&logo=github)
 ![Repositories](https://img.shields.io/badge/Repositories-5-1B72C0?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 ![GitHub Sponsors](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge)
 
-[Website](https://wsa-installer.github.io) · [Download](https://github.com/WSA-Installer/wsa-installer/releases/latest) · [Documentation](https://github.com/WSA-Installer/wsa-installer/tree/main/docs) · [YouTube](https://www.youtube.com/@AT_Tech_Zone)
+[Website](https://wsa-installer.github.io) · [Download](https://github.com/WSA-Next/wsa-next/releases/latest) · [Documentation](https://github.com/WSA-Next/wsa-next/tree/main/docs) · [YouTube](https://www.youtube.com/@AT_Tech_Zone)
 
 </div>
 
@@ -33,10 +33,10 @@
 
 | Repository | Description | Stars | Language |
 |:-----------|:------------|:------|:---------|
-| **[wsa-installer](https://github.com/WSA-Installer/wsa-installer)** | Main installer — one-click WSA + Play Store setup with background service, self-update, repair, and file sharing | ![Stars](https://img.shields.io/github/stars/WSA-Installer/wsa-installer?style=social) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
-| **[wsa-embedded-tools](https://github.com/WSA-Installer/wsa-installer/tree/main/embedded-tools)** | Source code for all native modules — ApkIconShlExt, WSA Net Provider, aapt++ | ![Stars](https://img.shields.io/github/stars/WSA-Installer/wsa-installer?style=social) | ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) |
-| **[wsa-webdav](https://github.com/WSA-Installer/wsa-webdav)** | Headless Android WebDAV server APK — access WSA file system from any browser with root support | ![Stars](https://img.shields.io/github/stars/WSA-Installer/wsa-webdav?style=social) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) |
-| **[wsa-website](https://github.com/WSA-Installer/wsa-website)** | Official website — landing page, documentation, download hub, blog | ![Stars](https://img.shields.io/github/stars/WSA-Installer/wsa-website?style=social) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) |
+| **[wsa-installer](https://github.com/WSA-Next/wsa-next)** | Main installer — one-click WSA + Play Store setup with background service, self-update, repair, and file sharing | ![Stars](https://img.shields.io/github/stars/WSA-Installer/wsa-installer?style=social) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
+| **[wsa-embedded-tools](https://github.com/WSA-Next/wsa-next/tree/main/embedded-tools)** | Source code for all native modules — ApkIconShlExt, WSA Net Provider, aapt++ | ![Stars](https://img.shields.io/github/stars/WSA-Installer/wsa-installer?style=social) | ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) |
+| **[wsa-webdav](https://github.com/WSA-Next/wsa-webdav)** | Headless Android WebDAV server APK — access WSA file system from any browser with root support | ![Stars](https://img.shields.io/github/stars/WSA-Installer/wsa-webdav?style=social) | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) |
+| **[wsa-website](https://github.com/WSA-Next/wsa-website)** | Official website — landing page, documentation, download hub, blog | ![Stars](https://img.shields.io/github/stars/WSA-Installer/wsa-website?style=social) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) |
 
 </div>
 
@@ -88,12 +88,12 @@
 
 | File | Size | Description |
 |:-----|:-----|:------------|
-| [WSA_Installer_Setup.exe](https://github.com/WSA-Installer/wsa-installer/releases/latest) | ~228 MB | Professional NSIS installer |
-| [bundle.wsa](https://github.com/WSA-Installer/wsa-installer/releases/latest) | ~1.21 GB | Pre-packaged WSA bundle (optional) |
+| [WSA_Installer_Setup.exe](https://github.com/WSA-Next/wsa-next/releases/latest) | ~228 MB | Professional NSIS installer |
+| [bundle.wsa](https://github.com/WSA-Next/wsa-next/releases/latest) | ~1.21 GB | Pre-packaged WSA bundle (optional) |
 
 ### 2. Install
 
-1. Download `WSA_Installer_Setup.exe` from the [latest release](https://github.com/WSA-Installer/wsa-installer/releases/latest)
+1. Download `WSA_Installer_Setup.exe` from the [latest release](https://github.com/WSA-Next/wsa-next/releases/latest)
 2. Right-click → **Run as administrator**
 3. Follow the 5-step wizard: **Intro → Check → Install → Play Store → Complete**
 
@@ -154,7 +154,7 @@ graph TB
     RC --> WU
 ```
 
-> Source code for all native modules is available in [embedded-tools](https://github.com/WSA-Installer/wsa-installer/tree/main/embedded-tools).
+> Source code for all native modules is available in [embedded-tools](https://github.com/WSA-Next/wsa-next/tree/main/embedded-tools).
 
 <br>
 
@@ -179,7 +179,7 @@ graph TB
 
 [![YouTube](https://img.shields.io/badge/YouTube-AT_Tech_Zone-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@AT_Tech_Zone)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-donate-yellow?style=for-the-badge&logo=buy-me-a-coffee)](https://buymeacoffee.com/mrcyberdev)
-[![GitHub Discussions](https://img.shields.io/badge/Discussions-Join-1B72C0?style=for-the-badge&logo=github)](https://github.com/WSA-Installer/wsa-installer/discussions)
+[![GitHub Discussions](https://img.shields.io/badge/Discussions-Join-1B72C0?style=for-the-badge&logo=github)](https://github.com/WSA-Next/wsa-next/discussions)
 
 </div>
 
@@ -187,11 +187,11 @@ graph TB
 
 ## Contributing
 
-We welcome contributions! See our [Contributing Guide](https://github.com/WSA-Installer/wsa-installer/blob/main/CONTRIBUTING.md) for details.
+We welcome contributions! See our [Contributing Guide](https://github.com/WSA-Next/wsa-next/blob/main/CONTRIBUTING.md) for details.
 
 ## License
 
-This project is licensed under the **MIT License** — see [LICENSE](https://github.com/WSA-Installer/wsa-installer/blob/main/LICENSE) for details.
+This project is licensed under the **MIT License** — see [LICENSE](https://github.com/WSA-Next/wsa-next/blob/main/LICENSE) for details.
 
 ---
 

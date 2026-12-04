@@ -1,4 +1,4 @@
-# WSA Installer — Release Notes Template
+# WSA Next — Release Notes Template
 
 Use this template when creating GitHub releases.
 
@@ -52,7 +52,7 @@ Existing users can upgrade via the built-in self-update feature, or download the
 
 ### Full Changelog
 
-See [CHANGELOG.md](https://github.com/WSA-Installer/wsa-installer/blob/main/CHANGELOG.md) for the complete changelog.
+See [CHANGELOG.md](https://github.com/WSA-Next/wsa-next/blob/main/CHANGELOG.md) for the complete changelog.
 
 ### Credits
 
